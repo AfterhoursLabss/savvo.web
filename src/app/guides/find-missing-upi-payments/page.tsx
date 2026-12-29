@@ -16,20 +16,66 @@ export default function Page() {
         </p>
       }
     >
-      <h2>Why some UPI payments have no bank SMS</h2>
+      <h2>What changes from 1 January 2027</h2>
+      <p>
+        Under new RBI rules, banks must text you only about electronic payments above ₹500. For ₹500 or less, each bank
+        decides. Email alerts continue if your bank has your email address.
+      </p>
       <ul>
         <li>
-          <strong>Small-payment limits.</strong> Some banks stopped texting for low-value UPI payments to cut SMS
-          costs. HDFC Bank, for example, announced in 2024 that it would no longer send SMS for UPI debits under ₹100,
-          sending an email instead.
+          <strong>HDFC Bank</strong> stops SMS for UPI payments of ₹500 or less from 1 January.
         </li>
         <li>
-          <strong>UPI Lite.</strong> Payments from a UPI Lite balance come out of a small on-device wallet, not
-          straight from your account, so your bank only texts you when the wallet is topped up, not for each payment.
+          <strong>ICICI Bank</strong> stops SMS for all electronic payments of ₹500 or less from 7 January.
+        </li>
+      </ul>
+      <p>
+        Other banks may do the same, so check with yours. More in{" "}
+        <a href="https://www.businesstoday.in/personal-finance/banking/story/hdfc-bank-icici-bank-canara-bank-sms-alert-rules-to-change-from-january-2027-what-customers-need-to-know-572821-2026-12-14">
+          Business Today&apos;s report
+        </a>
+        .
+      </p>
+
+      <h2>How Savvo handles payments with no SMS</h2>
+      <p>Savvo doesn&apos;t rely on bank SMS alone. You choose whether to allow the first two:</p>
+      <ul>
+        <li>
+          <strong>Alerts from payment and bank apps.</strong> If the app shows a notification for the payment, Savvo
+          logs it. When the bank texts you too, it&apos;s counted once.
         </li>
         <li>
-          <strong>Delayed or dropped messages.</strong> SMS delivery isn&apos;t guaranteed. A message can arrive
-          hours late, or not at all when your phone is out of network.
+          <strong>&ldquo;Did you pay with Google Pay?&rdquo;</strong> Google Pay and PhonePe usually show no alert for
+          money you send. Savvo can see that the app was open, never what was on its screen, and asks you for the
+          amount.
+        </li>
+        <li>
+          <strong>The balance check.</strong> When your next bank SMS shows less money than your logged payments
+          explain, Savvo shows you the gap and you say what it was.
+        </li>
+        <li>
+          <strong>Adding it yourself.</strong> Type &ldquo;40 chai&rdquo;, use the home screen widget, or let the
+          evening reminder ask you once a day.
+        </li>
+      </ul>
+      <p>
+        Without the SMS, no app can catch every small payment by itself. Where Savvo can&apos;t see one, it asks you and
+        doesn&apos;t guess.
+      </p>
+
+      <h2>Other reasons a payment has no bank SMS</h2>
+      <ul>
+        <li>
+          <strong>Earlier limits.</strong> Some banks had already stopped texting about small payments. HDFC Bank, for
+          example, ended SMS for UPI payments up to ₹100 in June 2024 and kept the email alerts.
+        </li>
+        <li>
+          <strong>UPI Lite.</strong> Payments from a UPI Lite balance come out of a small on-device wallet, not straight
+          from your account, so your bank only texts you when the wallet is topped up, not for each payment.
+        </li>
+        <li>
+          <strong>Delayed or dropped messages.</strong> SMS delivery isn&apos;t guaranteed. A message can arrive hours
+          late, or not at all when your phone is out of network.
         </li>
       </ul>
       <p>
@@ -38,9 +84,7 @@ export default function Page() {
       </p>
 
       <h2>Spot the gap from your balance</h2>
-      <p>
-        Most bank SMS include your available balance. Take two messages from the same account, one after the other:
-      </p>
+      <p>Most bank SMS include your available balance. Take two messages from the same account, one after the other:</p>
       <ol>
         <li>Note the balance in the earlier message, say ₹12,500.</li>
         <li>Subtract every payment you logged between the two messages, say ₹2,000.</li>
@@ -49,24 +93,23 @@ export default function Page() {
         </li>
       </ol>
       <p>
-        That ₹40 is almost always a small UPI payment. Check your UPI app&apos;s history around that time to see who
-        it went to.
+        That ₹40 is almost always a small UPI payment. Check your UPI app&apos;s history around that time to see who it
+        went to.
       </p>
 
-      <h2>Use your UPI app&apos;s notifications</h2>
+      <h2>Check your UPI app&apos;s history</h2>
       <p>
-        Even when the bank stays quiet, UPI apps such as Google Pay and PhonePe usually show a notification like
-        &ldquo;Paid ₹40 to Ravi Auto&rdquo;. Your notification history (Android: Settings → Notifications →
-        Notification history, if it&apos;s turned on) keeps those for 24 hours, which is often enough to catch up at
-        the end of the day.
+        Every UPI app keeps a list of what you paid, even when the bank stays quiet. A quick look at the end of the day
+        is enough to catch up. Some payment and bank apps also show a notification like &ldquo;Paid ₹40 to Ravi
+        Auto&rdquo;, but many show nothing for money you send, so don&apos;t count on it.
       </p>
 
       <h2>Let a tracker do it for you</h2>
       <p>
-        An expense tracker that reads both bank SMS and payment-app notifications catches most of these payments as
-        they happen. Some go further and run the balance check above for you, so a missed payment shows up as
-        &ldquo;₹40 we missed?&rdquo; that you can add in one tap. The key is that the app asks; it shouldn&apos;t add
-        payments you never made.
+        An expense tracker that reads payment-app notifications as well as bank SMS catches more of these payments as
+        they happen. Some also run the balance check above for you, so a missed payment shows up as &ldquo;A ₹40 payment
+        we missed?&rdquo; and you can add it in one tap. The app should ask; it shouldn&apos;t add payments you never
+        made.
       </p>
       <p>
         For the bigger picture, see{" "}

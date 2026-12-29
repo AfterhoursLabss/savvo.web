@@ -31,9 +31,9 @@ export const guides: Guide[] = [
     slug: "find-missing-upi-payments",
     title: "Find the UPI payments your bank never texted you about",
     description:
-      "Small UPI payments often come with no bank SMS. Here's why, how to spot the gap from your balance, and how to log them so your monthly total is right.",
+      "From January 2027, banks can stop texting you about payments of ₹500 or less. What changes, how to spot the gap from your balance, and how to log them.",
     published: "2026-12-22",
-    updated: "2026-12-22",
+    updated: "2026-12-29",
   },
 ];
 
