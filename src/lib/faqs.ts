@@ -29,6 +29,10 @@ export const faqs: { q: string; a: string }[] = [
     a: "To log payments from your bank’s messages without you typing. Savvo reads only business senders (like VM-HDFCBK), never messages from people. You can turn it off any time and still add payments by hand.",
   },
   {
+    q: "My bank is stopping SMS for ₹500 or less. Will Savvo still work?",
+    a: "Yes, but you’ll add more of the small payments yourself. From January 2027 banks can stop texting about payments of ₹500 or less. Savvo also reads alerts from payment and bank apps, asks “Did you pay with Google Pay?” when an app sends none, and points out when your bank balance dropped by more than it logged.",
+  },
+  {
     q: "Which banks does it support?",
     a: "Formats from HDFC Bank, SBI, ICICI Bank, Axis Bank, SBI Card and Paytm are tested, and a generic reader handles many other banks' UPI messages. If yours is missed, open an issue on GitHub with the message, with account numbers and names removed.",
   },
