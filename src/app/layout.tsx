@@ -43,7 +43,8 @@ export const metadata: Metadata = {
   },
   twitter: { card: "summary_large_image", title, description: site.description },
   formatDetection: { telephone: false, email: false, address: false },
-  // Google Search Console ownership (URL-prefix property https://savvo.oxvishall.xyz/). Keep it, or Search Console unverifies the site.
+  // Proves to Google that the old address, savvo.oxvishall.xyz, is ours while it moves here (it forwards to this page).
+  // Keep it, or Search Console forgets the move. The new address is verified by a DNS record on afterhourslabs.space.
   verification: { google: "XivdeB2Hw_MmKawjCSBWiFIEvZcA-wDBHYfd5T3hVUM" },
 };
 
