@@ -47,5 +47,5 @@ export const site = {
     "Android expense tracker",
   ],
   /** Absolute origin for canonical, Open Graph and sitemap URLs: the live domain (SITE_URL overrides it). */
-  url: process.env.SITE_URL ?? "https://savvo.oxvishall.xyz",
+  url: process.env.SITE_URL ?? "https://savvo.afterhourslabs.space",
 } as const;
